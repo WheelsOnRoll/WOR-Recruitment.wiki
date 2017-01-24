@@ -1,4 +1,4 @@
-# HacktoberFest-NITK
+# WOR Recruitment
 
 Here is a basic outline of how to write Git instructions in the repository!
 
